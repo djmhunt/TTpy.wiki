@@ -1,5 +1,3 @@
-# TTpy
-
 # What is TTpy?
 TTpy allows you to explore behaviour in repeated decision-making tasks, i.e. tasks where an agent is confronted with a similar situation multiple times. Agents use knowledge gained from past instances of the situation to guide their understanding of the current situation. Agents can observe and act in each situation. Within TTpy, an agent is represented by a model. A simulation of a task can be run, where a model interacts with a task, but equally behaviour data collected from real participants (humans, rats, etc) can be used to identify which model parameters best match the participant's behaviour. 
 
